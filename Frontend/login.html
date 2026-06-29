@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StartupAnalyzer - Login</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">Startup<span>Analyzer</span></div>
+  <ul>
+    <li><a href="about.html#home">Home</a></li>
+    <li><a href="about.html#about">About</a></li>
+    <li><a href="analyzeproject.html#analyze">Analyze Project</a></li>
+    <li><a href="analyzeproject.html#projects">Previous Projects</a></li>
+    <li><a href="about.html#contact">Contact</a></li>
+  </ul>
+  <div class="nav-auth-buttons">
+    <a href="signup.html" class="nav-btn">Sign Up</a>
+  </div>
+</nav>
+
+<section class="auth-section">
+  <div class="auth-container single-form">
+    <div class="auth-box-form">
+      <h2>Login</h2>
+      <p>Access your account</p>
+
+      <form id="loginForm">
+        <div class="input-box">
+          <label>Email</label>
+          <input type="email" id="loginEmail" required>
+        </div>
+
+        <div class="input-box">
+          <label>Password</label>
+          <input type="password" id="loginPassword" required>
+        </div>
+
+        <button type="submit" class="submit-btn">Login</button>
+      </form>
+
+      <p>
+        Don't have an account? <a href="signup.html">Sign up</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

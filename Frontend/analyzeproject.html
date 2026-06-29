@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StartupAnalyzer - Analyze Workspace</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">Startup<span>Analyzer</span></div>
+
+    <ul>
+      <li><a href="about.html#home">Home</a></li>
+      <li><a href="about.html#about">About</a></li>
+      <li><a href="analyzeproject.html#analyze">Analyze Project</a></li>
+      <li><a href="analyzeproject.html#projects">Previous Projects</a></li>
+      <li><a href="about.html#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-auth-buttons">
+      <a href="login.html" class="nav-btn-outline">Login</a>
+      <a href="signup.html" class="nav-btn">Sign Up</a>
+    </div>
+  </nav>
+
+  <!-- ANALYZE FORM -->
+  <section class="form-section" id="analyze">
+
+    <div class="form-container">
+
+      <h2 class="form-title">Analyze Your Startup Project</h2>
+
+      <form id="startupForm">
+
+        <div class="input-box full">
+          <label>Startup Name</label>
+          <input type="text" id="startupName" required>
+        </div>
+
+        <div class="row">
+          <div class="input-box">
+            <label>Budget</label>
+            <input type="number" id="budget" required>
+          </div>
+
+          <div class="input-box">
+            <label>Audience</label>
+            <input type="text" id="audience" required>
+          </div>
+        </div>
+
+        <div class="input-box full">
+          <label>Idea</label>
+          <textarea id="idea" required></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Analyze With AI</button>
+
+      </form>
+
+    </div>
+
+  </section>
+<!--RESULTS SECTION-->
+<section class="result-section" id="results">
+
+  <h2 class="section-title">AI Analysis <span>Results</span></h2>
+
+  <div class="dashboard">
+
+    <div class="result-card">
+      <i class="fa-solid fa-star"></i>
+      <h3>Success Score</h3>
+      <div class="score" id="score1">0%</div>
+    </div>
+
+    <div class="result-card">
+      <i class="fa-solid fa-chart-pie"></i>
+      <h3>Market Potential</h3>
+      <div class="score" id="score2">0%</div>
+    </div>
+
+    <div class="result-card">
+      <i class="fa-solid fa-triangle-exclamation"></i>
+      <h3>Risk Level</h3>
+      <div class="score" id="score3">0%</div>
+    </div>
+
+    <div class="result-card">
+      <i class="fa-solid fa-rocket"></i>
+      <h3>Growth Chance</h3>
+      <div class="score" id="score4">0%</div>
+    </div>
+
+  </div>
+</section>
+
+<!--PREVIOUS PROJECTS SECTION--> 
+<section class="projects" id="projects">
+
+  <h2 class="section-title">Previous <span>Projects</span></h2>
+
+  <div class="project-grid" id="projectGrid">
+
+    <!-- JS will load MongoDB projects here -->
+    <!-- Optional demo cards (can remove later) -->
+
+    <div class="project-card">
+      <i class="fa-solid fa-store"></i>
+      <h3>E-Commerce AI</h3>
+      <p>AI-powered shopping recommendation system.</p>
+    </div>
+
+    <div class="project-card">
+      <i class="fa-solid fa-graduation-cap"></i>
+      <h3>Edu Smart</h3>
+      <p>Student learning and performance prediction platform.</p>
+    </div>
+
+    <div class="project-card">
+      <i class="fa-solid fa-hospital"></i>
+      <h3>Health AI</h3>
+      <p>Medical startup analysis and patient prediction system.</p>
+    </div>
+
+  </div>
+
+</section>
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Startup Analyzer</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

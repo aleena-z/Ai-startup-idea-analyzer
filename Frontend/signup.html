@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StartupAnalyzer - Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">Startup<span>Analyzer</span></div>
+    <ul>
+      <li><a href="about.html#home">Home</a></li>
+      <li><a href="about.html#about">About</a></li>
+      <li><a href="analyzeproject.html#analyze">Analyze Project</a></li>
+      <li><a href="analyzeproject.html#projects">Previous Projects</a></li>
+      <li><a href="about.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-auth-buttons">
+      <a href="login.html" class="nav-btn-outline">Login</a>
+    </div>
+  </nav>
+
+  <section class="auth-section">
+    <div class="auth-container single-form">
+      <div class="auth-box-form">
+        <h2>Create Account</h2>
+        <p>Join us to start testing your startup paths</p>
+        <form id="signupForm">
+          <div class="input-box">
+            <label>Full Name</label>
+            <input type="text" id="fullName" placeholder="Enter your full name" required>
+          </div>
+
+          <div class="input-box">
+            <label>Email Address</label>
+            <input type="email" id="email" placeholder="Create your account email" required>
+          </div>
+
+          <div class="input-box">
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Create a strong password" required>
+          </div>
+
+          <button type="submit" class="submit-btn">Sign Up</button>
+        </form>
+
+        <p style="margin-top: 15px; font-size: 14px; color: #cbd5e1;">
+          Already have an account? <a href="login.html" style="color: #06b6d4; text-decoration: none;">Login here</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Abcd - AI Startup Analyzer</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

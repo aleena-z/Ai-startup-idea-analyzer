@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Startup Analyzer</title>
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+  <!-- GOOGLE FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght=300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<button onclick="saveUser()">Save</button>
+
+<script>
+  async function sendContact() {
+  const name = document.getElementById("name").value;
+  const email = document.getElementById("email").value;
+  const message = document.getElementById("message").value;
+
+  const response = await fetch("http://localhost:5000/api/contact", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+      name,
+      email,
+      message
+    })
+  });
+
+  const data = await response.json();
+  console.log(data);
+
+  alert("Message sent!");
+}
+async function saveUser() {
+
+  const name = document.getElementById("name").value;
+  const email = document.getElementById("email").value;
+
+  const response = await fetch("http://localhost:5000/add-user", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+      name,
+      email
+    })
+  });
+
+  const data = await response.json();
+
+  console.log(data);
+}
+</script>
+<body>
+<input type="text" id="fullName" placeholder="Name">
+<input type="email" id="email" placeholder="Email">
+  <!-- //naviagation bar -->
+  <nav>
+    <div class="logo">
+      Startup<span>Analyzer</span>
+    </div>
+    <ul>
+      <li><a href="about.html#home">Home</a></li>
+      <li><a href="about.html#about">About</a></li>
+      <li><a href="analyzeproject.html#analyze">Analyze Project</a></li>
+      <li><a href="analyzeproject.html#projects">Previous Projects</a></li>
+      <li><a href="about.html#contact">Contact</a></li>
+    </ul>
+<div class="nav-auth-buttons">
+  <a href="login.html" class="nav-btn-outline">Login</a>
+  <a href="signup.html" class="nav-btn">Sign Up</a>
+</div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Analyze Your <span>Startup Idea</span> With AI</h1>
+      <p><hr><br>
+        Discover your startup potential using Artificial Intelligence.
+        Get market insights, risk analysis, growth predictions,
+        and smart AI recommendations instantly.
+      </p>
+      <div class="hero-buttons">
+        <a href="analyzeproject.html#analyze" class="btn1">Analyze Now</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="hero-card">
+        <i class="fa-solid fa-brain"></i>
+        <h2>AI Based Startup Analysis</h2>
+        <p><br>
+          Powerful AI system that analyzes startup ideas <br>and predicts 
+          future success potential professionally.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- //about -->
+  <section class="about" id="about">
+    <h2 class="section-title">About <span>Project</span></h2>
+    <div class="about-container">
+      <div class="about-box">
+        <i class="fa-solid fa-robot"></i>
+        <h3>AI Verification</h3>
+        <p>This platform verifies startup ideas using Artificial Intelligence and predicts market opportunities.</p>
+      </div>
+      <div class="about-box">
+        <i class="fa-solid fa-chart-line"></i>
+        <h3>Business Analysis</h3>
+        <p>Analyze risk level, growth chances, market demand, and startup competition.</p>
+      </div>
+      <div class="about-box">
+        <i class="fa-solid fa-lightbulb"></i>
+        <h3>Smart Suggestions</h3>
+        <p>Get AI-powered suggestions to improve your business model.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- //contact -->
+  <section class="contact" id="contact">
+    <h2 class="section-title">Contact <span>Us</span></h2>
+    <div class="contact-box">
+      <p><i class="fa-solid fa-envelope"></i> Abcd@gmail.com</p>
+      <p><i class="fa-solid fa-phone"></i> +92 3000 0000 00</p>
+      <p><i class="fa-solid fa-location-dot"></i> Abcd, Pakistan</p>
+    </div>
+  </section>
+
+  <!-- // FOOTER  -->
+  <footer>
+    <p>© 2026 Abcd - AI Startup Analyzer</p>
+  </footer>
+  <script src="script.js"></script>
+  <input type="text" id="name" placeholder="Name">
+<input type="email" id="email" placeholder="Email">
+<textarea id="message" placeholder="Message"></textarea>
+
+<button onclick="sendContact()">Send</button>
+</body>
+</html>
